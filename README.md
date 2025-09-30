@@ -1,6 +1,7 @@
 # Online Quiz Application
 
-**Live Demo:**
+**Live Demo:** [Quiz Web App](https://quiz-web-app-blond.vercel.app/)
+
 
 An interactive **quiz web application** built with **React.js, Tailwind CSS, Express.js, and SQLite**.  
 This project demonstrates a complete quiz-taking flow — start a quiz, answer questions, navigate, auto-submit with a timer, and view detailed results.  
@@ -142,7 +143,7 @@ If you found this project useful, don’t forget to **star the repo**!
  
 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/ruchika-81113332a/)
  
-**Try the Live Demo:** 
+**Try the Live Demo:**  [Quiz Web App](https://quiz-web-app-blond.vercel.app/)
  
 Thank you for visiting!
 Happy coding! 💻
