@@ -15,7 +15,7 @@ function Quiz() {
   // Fetch questions from backend
   useEffect(() => {
     axios
-      .get("http://localhost:5000/api/quiz/questions")
+      .get("https://quiz-web-app-6hxy.onrender.com/api/quiz/questions")
       .then((res) => {
         setQuestions(res.data.questions);
         setLoading(false);
@@ -53,9 +53,12 @@ function Quiz() {
 
   const handleSubmit = async () => {
     try {
-      const res = await axios.post("http://localhost:5000/api/quiz/submit", {
-        answers,
-      });
+      const res = await axios.post(
+        "https://quiz-web-app-6hxy.onrender.com/api/quiz/submit",
+        {
+          answers,
+        }
+      );
       navigate("/result", { state: { result: res.data } });
     } catch (err) {
       console.error("Error submitting quiz:", err);
