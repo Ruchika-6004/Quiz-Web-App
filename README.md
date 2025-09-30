@@ -1,4 +1,4 @@
-# Online Quiz Application
+# Quiz Web Application
 
 **Live Demo:** [Quiz Web App](https://quiz-web-app-blond.vercel.app/)
 
@@ -38,8 +38,8 @@ To build a **full-stack quiz application** that allows users to:
 ##  Features  
 
 ###  Backend (Node.js + Express + SQLite)  
-- `/api/questions` → Returns quiz questions (without correct answers)  
-- `/api/submit` → Accepts user answers, calculates score, returns summary  
+- `/api/quiz/questions` → Returns quiz questions (without correct answers)  
+- `/api/quiz/submit` → Accepts user answers, calculates score, returns summary  
 - SQLite database for questions, options, and correct answers  
 - Modular folder structure with routes, controllers, and services  
 
@@ -71,9 +71,9 @@ To build a **full-stack quiz application** that allows users to:
 ## Folder Structure
 
 ```
-online-quiz-app/
+quiz-web-app/
 │
-├── quiz-backend/              # Backend (Node + Express + SQLite)
+├── backend/              # Backend (Node + Express + SQLite)
 │   ├── index.js               # Server entry point
 │   ├── database.sqlite        # SQLite database
 │   ├── routes/                # API routes
@@ -82,7 +82,7 @@ online-quiz-app/
 │   ├── tests/                 # Backend test cases
 │   ├── package.json           # Dependencies
 │
-├── quiz-frontend/             # Frontend (React + Tailwind)
+├── frontend/             # Frontend (React + Tailwind)
 │   ├── public/                # Static assets
 │   ├── src/
 │   │   ├── components/        # Reusable UI components
@@ -100,13 +100,13 @@ online-quiz-app/
 ### 1️ Clone Repository
 
 bash 
-git clone https://github.com/Ruchika-6004/online-quiz-app.git
-cd online-quiz-app
+git clone https://github.com/Ruchika-6004/Quiz-Web-App.git
+cd Quiz-Web-App
 
 ### 2️ Setup Backend
 
 bash
-cd quiz-backend
+cd backend
 npm install
 node index.js
 
@@ -115,14 +115,14 @@ node index.js
 ### 3️ Setup Frontend
 
 bash
-cd quiz-frontend
+cd frontend
 npm install
 npm start
  Runs on: `http://localhost:3000`
 
 ### 4️ Run Backend Tests
 bash
-cd quiz-backend
+cd backend
 npm test
 
 ##  Conclusion
@@ -135,7 +135,7 @@ A clean, responsive, and functional **quiz application** demonstrating:
 * **Bonus features** like timer, restart, and detailed results
 
 
-## ⭐ Found this project useful?
+## Found this project useful?
 
 If you found this project useful, don’t forget to **star the repo**!
  
